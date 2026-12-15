@@ -1,5 +1,7 @@
 # الأمن المستوى التالت
 
+النسخة الإنجليزية: [security-level-three-en](https://github.com/ahmed-diaa1/security-level-three-en)  
+
 ده المستوى التالت بعد [المستوى التاني](https://github.com/ahmed-diaa1/security-level-two)  
 اللي هناك قرا الصلاحيات والمصادقة  
 واللي هنا بيشفر ملف بنفسه ويحلل السجل بسرعة ويتبع الاتصالات الخارجة  
